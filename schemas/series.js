@@ -22,12 +22,6 @@ export default {
       },
     },
     {
-      title: 'Seasonal',
-      name: 'seasonal',
-      type: 'boolean',
-      initialValue: false,
-    },
-    {
       name: 'banner',
       title: 'Banner',
       type: 'myImage',
